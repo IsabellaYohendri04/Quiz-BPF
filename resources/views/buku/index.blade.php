@@ -34,7 +34,7 @@
             <div class="collapse navbar-collapse  w-auto " id="sidenav-collapse-main">
                 <ul class="navbar-nav">
                     <li class="nav-item">
-                        <a class="nav-link active" href="../pages/dashboard.html">
+                        <a class="nav-link active" href="{{ route('buku.index') }}">
                             <div
                                 class="icon icon-shape icon-sm border-radius-md text-center me-2 d-flex align-items-center justify-content-center">
                                 <i class="ni ni-tv-2 text-dark text-sm opacity-10"></i>
@@ -42,15 +42,7 @@
                             <span class="nav-link-text ms-1">Tabel</span>
                         </a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link " href="">
-                            <div
-                                class="icon icon-shape icon-sm border-radius-md text-center me-2 d-flex align-items-center justify-content-center">
-                                <i class="ni ni-calendar-grid-58 text-dark text-sm opacity-10"></i>
-                            </div>
-                            <span class="nav-link-text ms-1">Tables</span>
-                        </a>
-                    </li>
+
 
                 </ul>
             </div>
@@ -294,292 +286,119 @@
                         </div>
                     </div>
                 </div>
-                <div class="row mt-4">
-                    <div class="col-lg-7 mb-lg-0 mb-4">
-                        <div class="card z-index-2 h-100">
-                            <div class="card-header pb-0 pt-3 bg-transparent">
-                                <h6 class="text-capitalize">Sales overview</h6>
-                                <p class="text-sm mb-0">
-                                    <i class="fa fa-arrow-up text-success"></i>
-                                    <span class="font-weight-bold">4% more</span> in 2021
-                                </p>
-                            </div>
-                            <div class="card-body p-3">
-                                <div class="chart">
-                                    <canvas id="chart-line" class="chart-canvas" height="300"></canvas>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-5">
-                        <div class="card card-carousel overflow-hidden h-100 p-0">
-                            <div id="carouselExampleCaptions" class="carousel slide h-100" data-bs-ride="carousel">
-                                <div class="carousel-inner border-radius-lg h-100">
-                                    <div class="carousel-item h-100 active"
-                                        style="background-image: url('../assets/img/carousel-1.jpg');
-      background-size: cover;">
-                                        <div class="carousel-caption d-none d-md-block bottom-0 text-start start-0 ms-5">
-                                            <div
-                                                class="icon icon-shape icon-sm bg-white text-center border-radius-md mb-3">
-                                                <i class="ni ni-camera-compact text-dark opacity-10"></i>
-                                            </div>
-                                            <h5 class="text-white mb-1">Get started with Argon</h5>
-                                            <p>There’s nothing I really wanted to do in life that I wasn’t able to get good
-                                                at.</p>
-                                        </div>
-                                    </div>
-                                    <div class="carousel-item h-100"
-                                        style="background-image: url('../assets/img/carousel-2.jpg');
-      background-size: cover;">
-                                        <div class="carousel-caption d-none d-md-block bottom-0 text-start start-0 ms-5">
-                                            <div
-                                                class="icon icon-shape icon-sm bg-white text-center border-radius-md mb-3">
-                                                <i class="ni ni-bulb-61 text-dark opacity-10"></i>
-                                            </div>
-                                            <h5 class="text-white mb-1">Faster way to create web pages</h5>
-                                            <p>That’s my skill. I’m not really specifically talented at anything except for
-                                                the ability to learn.</p>
-                                        </div>
-                                    </div>
-                                    <div class="carousel-item h-100"
-                                        style="background-image: url('../assets/img/carousel-3.jpg');
-      background-size: cover;">
-                                        <div class="carousel-caption d-none d-md-block bottom-0 text-start start-0 ms-5">
-                                            <div
-                                                class="icon icon-shape icon-sm bg-white text-center border-radius-md mb-3">
-                                                <i class="ni ni-trophy text-dark opacity-10"></i>
-                                            </div>
-                                            <h5 class="text-white mb-1">Share with us your design tips!</h5>
-                                            <p>Don’t be afraid to be wrong because you can’t learn anything from a
-                                                compliment.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <button class="carousel-control-prev w-5 me-3" type="button"
-                                    data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
-                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                                    <span class="visually-hidden">Previous</span>
-                                </button>
-                                <button class="carousel-control-next w-5 me-3" type="button"
-                                    data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
-                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                                    <span class="visually-hidden">Next</span>
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="row mt-4">
-                    <div class="col-lg-7 mb-lg-0 mb-4">
-                        <div class="card ">
-                            <div class="card-header pb-0 p-3">
-                                <div class="d-flex justify-content-between">
-                                    <h6 class="mb-2">Sales by Country</h6>
-                                </div>
-                            </div>
-                            <div class="table-responsive">
-                                <table class="table align-items-center ">
-                                    <tbody>
 
-                                    </tbody>
-                                </table>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-5">
-                        <div class="card">
-                            <div class="card-header pb-0 p-3">
-                                <h6 class="mb-0">Categories</h6>
-                            </div>
-                            <div class="card-body p-3">
-                                <ul class="list-group">
-                                    <li
-                                        class="list-group-item border-0 d-flex justify-content-between ps-0 mb-2 border-radius-lg">
-                                        <div class="d-flex align-items-center">
-                                            <div class="icon icon-shape icon-sm me-3 bg-gradient-dark shadow text-center">
-                                                <i class="ni ni-mobile-button text-white opacity-10"></i>
-                                            </div>
-                                            <div class="d-flex flex-column">
-                                                <h6 class="mb-1 text-dark text-sm">Devices</h6>
-                                                <span class="text-xs">250 in stock, <span class="font-weight-bold">346+
-                                                        sold</span></span>
-                                            </div>
-                                        </div>
-                                        <div class="d-flex">
-                                            <button
-                                                class="btn btn-link btn-icon-only btn-rounded btn-sm text-dark icon-move-right my-auto"><i
-                                                    class="ni ni-bold-right" aria-hidden="true"></i></button>
-                                        </div>
-                                    </li>
-                                    <li
-                                        class="list-group-item border-0 d-flex justify-content-between ps-0 mb-2 border-radius-lg">
-                                        <div class="d-flex align-items-center">
-                                            <div class="icon icon-shape icon-sm me-3 bg-gradient-dark shadow text-center">
-                                                <i class="ni ni-tag text-white opacity-10"></i>
-                                            </div>
-                                            <div class="d-flex flex-column">
-                                                <h6 class="mb-1 text-dark text-sm">Tickets</h6>
-                                                <span class="text-xs">123 closed, <span class="font-weight-bold">15
-                                                        open</span></span>
-                                            </div>
-                                        </div>
-                                        <div class="d-flex">
-                                            <button
-                                                class="btn btn-link btn-icon-only btn-rounded btn-sm text-dark icon-move-right my-auto"><i
-                                                    class="ni ni-bold-right" aria-hidden="true"></i></button>
-                                        </div>
-                                    </li>
-                                    <li
-                                        class="list-group-item border-0 d-flex justify-content-between ps-0 mb-2 border-radius-lg">
-                                        <div class="d-flex align-items-center">
-                                            <div class="icon icon-shape icon-sm me-3 bg-gradient-dark shadow text-center">
-                                                <i class="ni ni-box-2 text-white opacity-10"></i>
-                                            </div>
-                                            <div class="d-flex flex-column">
-                                                <h6 class="mb-1 text-dark text-sm">Error logs</h6>
-                                                <span class="text-xs">1 is active, <span class="font-weight-bold">40
-                                                        closed</span></span>
-                                            </div>
-                                        </div>
-                                        <div class="d-flex">
-                                            <button
-                                                class="btn btn-link btn-icon-only btn-rounded btn-sm text-dark icon-move-right my-auto"><i
-                                                    class="ni ni-bold-right" aria-hidden="true"></i></button>
-                                        </div>
-                                    </li>
-                                    <li
-                                        class="list-group-item border-0 d-flex justify-content-between ps-0 border-radius-lg">
-                                        <div class="d-flex align-items-center">
-                                            <div class="icon icon-shape icon-sm me-3 bg-gradient-dark shadow text-center">
-                                                <i class="ni ni-satisfied text-white opacity-10"></i>
-                                            </div>
-                                            <div class="d-flex flex-column">
-                                                <h6 class="mb-1 text-dark text-sm">Happy users</h6>
-                                                <span class="text-xs font-weight-bold">+ 430</span>
-                                            </div>
-                                        </div>
-                                        <div class="d-flex">
-                                            <button
-                                                class="btn btn-link btn-icon-only btn-rounded btn-sm text-dark icon-move-right my-auto"><i
-                                                    class="ni ni-bold-right" aria-hidden="true"></i></button>
-                                        </div>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
+                <div class="row">
 
-                    <div class="row">
-                        <div> <a href="{{ route('buku.create') }}" class="btn btn-success text-white"><i
-                                    class="far fa-question-circle me-1"></i>
-                                Tambah
-                                Buku</a></div>
-                        <div class="col-12 mb-4">
-                            <div class="card border-0 shadow mb-4 mt-5">
-                                <div class="card-body">
-                                    <div class="table-responsive">
-                                        <table id="table-buku" class="table table-centered table-nowrap mb-0 rounded">
-                                            <thead class="thead-light">
+                    <div class="col-12 mb-4">
+
+                        <div class="card border-0 shadow mb-4 mt-5">
+                            <div class="card-body">
+                                @include('partials.alert')
+                                <div> <a href="{{ route('buku.create') }}" class="btn btn-success text-white"><i
+                                            class="far fa-question-circle me-1"></i>
+                                        Tambah
+                                        Buku</a></div>
+                                <div class="table-responsive">
+                                    <table id="table-buku" class="table table-centered table-nowrap mb-0 rounded">
+                                        <thead class="thead-light">
+                                            <tr>
+                                                <th class="border-0">Nama</th>
+                                                <th class="border-0">Penulis</th>
+                                                <th class="border-0">Penerbit</th>
+                                                <th class="border-0">Tahun Terbit</th>
+                                                <th class="border-0">Jumlah</th>
+
+                                                <th class="border-0 rounded-end">Action</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            @foreach ($dataBuku as $item)
                                                 <tr>
-                                                    <th class="border-0">Nama</th>
-                                                    <th class="border-0">Penulis</th>
-                                                    <th class="border-0">Penerbit</th>
-                                                    <th class="border-0">Tahun Terbit</th>
-                                                    <th class="border-0">Jumlah</th>
+                                                    <td>{{ $item->judul }}</td>
+                                                    <td>{{ $item->penulis }}</td>
+                                                    <td>{{ $item->penerbit }}</td>
+                                                    <td>{{ $item->tahun_terbit }}</td>
+                                                    <td>{{ $item->jumlah }}</td>
 
-                                                    <th class="border-0 rounded-end">Action</th>
-                                                </tr>
-                                            </thead>
-                                            {{-- <tbody>
-                                                @foreach ($dataBuku as $item)
-                                                    <tr>
-                                                        <td>{{ $item->judul }}</td>
-                                                        <td>{{ $item->penulis }}</td>
-                                                        <td>{{ $item->penerbit }}</td>
-                                                        <td>{{ $item->tahun_terbit }}</td>
-                                                        <td>{{ $item->jumlah }}</td>
-
-                                                        <td><a href="{{ route('buku.edit', $item->id) }}"
-                                                                class="btn btn-info btn-sm">
+                                                    <td><a href="{{ route('buku.edit', $item->id) }}"
+                                                            class="btn btn-info btn-sm">
+                                                            <svg class="icon icon-xs me-2" data-slot="icon"
+                                                                fill="none" stroke-width="1.5" stroke="currentColor"
+                                                                viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"
+                                                                aria-hidden="true">
+                                                                <path stroke-linecap="round" stroke-linejoin="round"
+                                                                    d="m16.862 4.487 1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L10.582 16.07a4.5 4.5 0 0 1-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 0 1 1.13-1.897l8.932-8.931Zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0 1 15.75 21H5.25A2.25 2.25 0 0 1 3 18.75V8.25A2.25 2.25 0 0 1 5.25 6H10">
+                                                                </path>
+                                                            </svg>
+                                                            Edit
+                                                        </a>
+                                                        <form action="{{ route('buku.destroy', $item->id) }}"
+                                                            method="POST" style="display:inline">
+                                                            @csrf
+                                                            @method('DELETE')
+                                                            <button type="submit" class="btn btn-danger btn-sm">
                                                                 <svg class="icon icon-xs me-2" data-slot="icon"
                                                                     fill="none" stroke-width="1.5"
                                                                     stroke="currentColor" viewBox="0 0 24 24"
                                                                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                                                                     <path stroke-linecap="round" stroke-linejoin="round"
-                                                                        d="m16.862 4.487 1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L10.582 16.07a4.5 4.5 0 0 1-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 0 1 1.13-1.897l8.932-8.931Zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0 1 15.75 21H5.25A2.25 2.25 0 0 1 3 18.75V8.25A2.25 2.25 0 0 1 5.25 6H10">
+                                                                        d="m14.74 9-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 0 1-2.244 2.077H8.084a2.25 2.25 0 0 1-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 0 0-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 0 1 3.478-.397m7.5 0v-.916c0-1.18-.91-2.164-2.09-2.201a51.964 51.964 0 0 0-3.32 0c-1.18.037-2.09 1.022-2.09 2.201v.916m7.5 0a48.667 48.667 0 0 0-7.5 0">
                                                                     </path>
                                                                 </svg>
-                                                                Edit
-                                                            </a>
-                                                            <form action="{{ route('buku.destroy', $item->id) }}"
-                                                                method="POST" style="display:inline">
-                                                                @csrf
-                                                                @method('DELETE')
-                                                                <button type="submit" class="btn btn-danger btn-sm">
-                                                                    <svg class="icon icon-xs me-2" data-slot="icon"
-                                                                        fill="none" stroke-width="1.5"
-                                                                        stroke="currentColor" viewBox="0 0 24 24"
-                                                                        xmlns="http://www.w3.org/2000/svg"
-                                                                        aria-hidden="true">
-                                                                        <path stroke-linecap="round"
-                                                                            stroke-linejoin="round"
-                                                                            d="m14.74 9-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 0 1-2.244 2.077H8.084a2.25 2.25 0 0 1-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 0 0-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 0 1 3.478-.397m7.5 0v-.916c0-1.18-.91-2.164-2.09-2.201a51.964 51.964 0 0 0-3.32 0c-1.18.037-2.09 1.022-2.09 2.201v.916m7.5 0a48.667 48.667 0 0 0-7.5 0">
-                                                                        </path>
-                                                                    </svg>
-                                                                    Hapus
-                                                                </button>
-                                                            </form>
-                                                        </td>
+                                                                Hapus
+                                                            </button>
+                                                        </form>
+                                                    </td>
 
-                                                    </tr>
-                                                @endforeach
-                                            </tbody> --}}
-                                        </table>
-                                    </div>
+                                                </tr>
+                                            @endforeach
+                                        </tbody>
+                                    </table>
                                 </div>
                             </div>
                         </div>
                     </div>
-
                 </div>
-                <footer class="footer pt-3  ">
-                    <div class="container-fluid">
-                        <div class="row align-items-center justify-content-lg-between">
-                            <div class="col-lg-6 mb-lg-0 mb-4">
-                                <div class="copyright text-center text-sm text-muted text-lg-start">
-                                    ©
-                                    <script>
-                                        document.write(new Date().getFullYear())
-                                    </script>,
-                                    made with <i class="fa fa-heart"></i> by
-                                    <a href="https://www.creative-tim.com" class="font-weight-bold"
-                                        target="_blank">Creative Tim</a>
-                                    for a better web.
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <ul class="nav nav-footer justify-content-center justify-content-lg-end">
-                                    <li class="nav-item">
-                                        <a href="https://www.creative-tim.com" class="nav-link text-muted"
-                                            target="_blank">Creative Tim</a>
-                                    </li>
-                                    <li class="nav-item">
-                                        <a href="https://www.creative-tim.com/presentation" class="nav-link text-muted"
-                                            target="_blank">About Us</a>
-                                    </li>
-                                    <li class="nav-item">
-                                        <a href="https://www.creative-tim.com/blog" class="nav-link text-muted"
-                                            target="_blank">Blog</a>
-                                    </li>
-                                    <li class="nav-item">
-                                        <a href="https://www.creative-tim.com/license" class="nav-link pe-0 text-muted"
-                                            target="_blank">License</a>
-                                    </li>
-                                </ul>
+
+            </div>
+            <footer class="footer pt-3  ">
+                <div class="container-fluid">
+                    <div class="row align-items-center justify-content-lg-between">
+                        <div class="col-lg-6 mb-lg-0 mb-4">
+                            <div class="copyright text-center text-sm text-muted text-lg-start">
+                                ©
+                                <script>
+                                    document.write(new Date().getFullYear())
+                                </script>,
+                                made with <i class="fa fa-heart"></i> by
+                                <a href="https://www.creative-tim.com" class="font-weight-bold" target="_blank">Creative
+                                    Tim</a>
+                                for a better web.
                             </div>
                         </div>
+                        <div class="col-lg-6">
+                            <ul class="nav nav-footer justify-content-center justify-content-lg-end">
+                                <li class="nav-item">
+                                    <a href="https://www.creative-tim.com" class="nav-link text-muted"
+                                        target="_blank">Creative Tim</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="https://www.creative-tim.com/presentation" class="nav-link text-muted"
+                                        target="_blank">About Us</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="https://www.creative-tim.com/blog" class="nav-link text-muted"
+                                        target="_blank">Blog</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="https://www.creative-tim.com/license" class="nav-link pe-0 text-muted"
+                                        target="_blank">License</a>
+                                </li>
+                            </ul>
+                        </div>
                     </div>
-                </footer>
+                </div>
+            </footer>
             </div>
         </main>
         <div class="fixed-plugin">

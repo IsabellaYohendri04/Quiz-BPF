@@ -103,6 +103,6 @@ class BukuController extends Controller
     {
          $data= Buku:: findOrFail($id);
         $data-> delete();
-         return redirect()->route('pelanggan.index')->with('success', 'Penghapusan Data Berhasil!');
+         return redirect()->route('buku.index')->with('success', 'Penghapusan Data Berhasil!');
     }
 }
